@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Raunak827/LeetCodeDaily/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Raunak827/LeetCodeDaily/tree/master/0739-daily-temperatures) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
+| [0898-transpose-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0898-transpose-matrix) |
 | [0907-koko-eating-bananas](https://github.com/Raunak827/LeetCodeDaily/tree/master/0907-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0977-squares-of-a-sorted-array) |
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
@@ -102,12 +103,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0054-spiral-matrix) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
+| [0898-transpose-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0898-transpose-matrix) |
 | [1677-matrix-diagonal-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1677-matrix-diagonal-sum) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0054-spiral-matrix) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
+| [0898-transpose-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0898-transpose-matrix) |
 | [1378-cells-with-odd-values-in-a-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/1378-cells-with-odd-values-in-a-matrix) |
 | [1505-create-target-array-in-the-given-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1505-create-target-array-in-the-given-order) |
 | [2048-build-array-from-permutation](https://github.com/Raunak827/LeetCodeDaily/tree/master/2048-build-array-from-permutation) |
