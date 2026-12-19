@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Raunak827/LeetCodeDaily/tree/master/0345-reverse-vowels-of-a-string) |
+| [1205-defanging-an-ip-address](https://github.com/Raunak827/LeetCodeDaily/tree/master/1205-defanging-an-ip-address) |
 | [1666-make-the-string-great](https://github.com/Raunak827/LeetCodeDaily/tree/master/1666-make-the-string-great) |
 | [1899-count-items-matching-a-rule](https://github.com/Raunak827/LeetCodeDaily/tree/master/1899-count-items-matching-a-rule) |
 ## Prefix Sum
