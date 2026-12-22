@@ -1,5 +1,10 @@
 # LeetCodeDaily
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+A collection of LeetCode questions to ace the coding interview!
+## My LeetCode Profile
+
+[![LeetCode: raunak827](https://img.shields.io/badge/LeetCode-raunak827-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/raunak827/)
+
+[![raunak827's LeetCode Stats](https://leetcard.jacoblin.cool/raunak827?theme=dark)](https://leetcode.com/u/raunak827/)
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
