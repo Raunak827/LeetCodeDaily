@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
 | [1138-grumpy-bookstore-owner](https://github.com/Raunak827/LeetCodeDaily/tree/master/1138-grumpy-bookstore-owner) |
+| [1200-minimum-absolute-difference](https://github.com/Raunak827/LeetCodeDaily/tree/master/1200-minimum-absolute-difference) |
 | [1378-cells-with-odd-values-in-a-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/1378-cells-with-odd-values-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0977-squares-of-a-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0977-squares-of-a-sorted-array) |
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
+| [1200-minimum-absolute-difference](https://github.com/Raunak827/LeetCodeDaily/tree/master/1200-minimum-absolute-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting
