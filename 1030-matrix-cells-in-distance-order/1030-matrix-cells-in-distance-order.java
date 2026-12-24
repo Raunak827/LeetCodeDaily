@@ -1,24 +1,19 @@
-class Solution{
-    public int[][] allCellsDistOrder(int R, int C, int r0, int c0) {
-        boolean[][] visited = new boolean[R][C];
-        int[][] result = new int[R * C][2];
-        int i = 0;
-        Queue<int[]> queue = new LinkedList<int[]>();
-        queue.offer(new int[]{r0, c0});
-        while (!queue.isEmpty()) {
-            int[] cell = queue.poll();
-            int r = cell[0];
-            int c = cell[1];
-            if (r < 0 || r >= R || c < 0 || c >= C) continue;
-            if (visited[r][c]) continue;
-            result[i] = cell;
-            i++;
-            visited[r][c] = true;
-            queue.offer(new int[]{r, c - 1});
-            queue.offer(new int[]{r, c + 1});
-            queue.offer(new int[]{r - 1, c});
-            queue.offer(new int[]{r + 1, c});
+class Solution {
+    public int[][] allCellsDistOrder(int rows, int cols, int rCenter, int cCenter) {
+        int [][] dis=new int [rows*cols][2];
+        int idx=0;
+        for(int i=0;i<rows;i++){
+            for(int j=0;j<cols;j++){
+                dis[idx][0]=i;
+                dis[idx][1]=j;
+                idx++;
+            }
         }
-        return result;
+        Arrays.sort(dis,(a,b)-> {
+            int disA=Math.abs(a[0]-rCenter)+Math.abs(a[1]-cCenter);
+            int disB=Math.abs(b[0]-rCenter)+Math.abs(b[1]-cCenter);
+            return disA-disB;
+        });
+        return dis;
     }
 }
