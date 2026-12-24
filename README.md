@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
+| [1043-partition-array-for-maximum-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1043-partition-array-for-maximum-sum) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
 | [1138-grumpy-bookstore-owner](https://github.com/Raunak827/LeetCodeDaily/tree/master/1138-grumpy-bookstore-owner) |
 | [1200-minimum-absolute-difference](https://github.com/Raunak827/LeetCodeDaily/tree/master/1200-minimum-absolute-difference) |
@@ -245,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1043-partition-array-for-maximum-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1043-partition-array-for-maximum-sum) |
 <!---LeetCode Topics End-->
