@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0002-add-two-numbers](https://github.com/Raunak827/LeetCodeDaily/tree/master/0002-add-two-numbers) |
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
+| [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1378-cells-with-odd-values-in-a-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/1378-cells-with-odd-values-in-a-matrix) |
 | [2383-add-two-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/2383-add-two-integers) |
 | [3908-valid-digit-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/3908-valid-digit-number) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0907-koko-eating-bananas](https://github.com/Raunak827/LeetCodeDaily/tree/master/0907-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0977-squares-of-a-sorted-array) |
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
+| [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
 | [1138-grumpy-bookstore-owner](https://github.com/Raunak827/LeetCodeDaily/tree/master/1138-grumpy-bookstore-owner) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0054-spiral-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0054-spiral-matrix) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
 | [0898-transpose-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0898-transpose-matrix) |
+| [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1677-matrix-diagonal-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1677-matrix-diagonal-sum) |
 ## Simulation
 |  |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/Raunak827/LeetCodeDaily/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0977-squares-of-a-sorted-array) |
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
+| [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/Raunak827/LeetCodeDaily/tree/master/1200-minimum-absolute-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -234,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
+## Geometry
+|  |
+| ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 <!---LeetCode Topics End-->
