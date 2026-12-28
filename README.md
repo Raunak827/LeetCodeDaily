@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1378-cells-with-odd-values-in-a-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/1378-cells-with-odd-values-in-a-matrix) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2383-add-two-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/2383-add-two-integers) |
 | [3908-valid-digit-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/3908-valid-digit-number) |
 | [4256-construct-uniform-parity-array-i](https://github.com/Raunak827/LeetCodeDaily/tree/master/4256-construct-uniform-parity-array-i) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1636-sort-array-by-increasing-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1677-matrix-diagonal-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1677-matrix-diagonal-sum) |
 | [1833-find-the-highest-altitude](https://github.com/Raunak827/LeetCodeDaily/tree/master/1833-find-the-highest-altitude) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1899-count-items-matching-a-rule](https://github.com/Raunak827/LeetCodeDaily/tree/master/1899-count-items-matching-a-rule) |
 | [2048-build-array-from-permutation](https://github.com/Raunak827/LeetCodeDaily/tree/master/2048-build-array-from-permutation) |
 | [2478-longest-nice-subarray](https://github.com/Raunak827/LeetCodeDaily/tree/master/2478-longest-nice-subarray) |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Raunak827/LeetCodeDaily/tree/master/0051-n-queens) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Algorithm X
 |  |
 | ------- |
@@ -197,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Raunak827/LeetCodeDaily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2478-longest-nice-subarray](https://github.com/Raunak827/LeetCodeDaily/tree/master/2478-longest-nice-subarray) |
 ## Pigeonhole Principle
 |  |
@@ -270,4 +274,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1043-partition-array-for-maximum-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1043-partition-array-for-maximum-sum) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Enumeration
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
