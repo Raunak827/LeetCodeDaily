@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0456-132-pattern](https://github.com/Raunak827/LeetCodeDaily/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Raunak827/LeetCodeDaily/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Raunak827/LeetCodeDaily/tree/master/0739-daily-temperatures) |
+| [1021-remove-outermost-parentheses](https://github.com/Raunak827/LeetCodeDaily/tree/master/1021-remove-outermost-parentheses) |
 | [1666-make-the-string-great](https://github.com/Raunak827/LeetCodeDaily/tree/master/1666-make-the-string-great) |
 ## Monotonic Stack
 |  |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Raunak827/LeetCodeDaily/tree/master/0345-reverse-vowels-of-a-string) |
+| [1021-remove-outermost-parentheses](https://github.com/Raunak827/LeetCodeDaily/tree/master/1021-remove-outermost-parentheses) |
 | [1205-defanging-an-ip-address](https://github.com/Raunak827/LeetCodeDaily/tree/master/1205-defanging-an-ip-address) |
 | [1666-make-the-string-great](https://github.com/Raunak827/LeetCodeDaily/tree/master/1666-make-the-string-great) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -287,4 +289,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Raunak827/LeetCodeDaily/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
