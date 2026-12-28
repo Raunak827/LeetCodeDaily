@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0455-assign-cookies](https://github.com/Raunak827/LeetCodeDaily/tree/master/0455-assign-cookies) |
 | [0456-132-pattern](https://github.com/Raunak827/LeetCodeDaily/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Raunak827/LeetCodeDaily/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [0739-daily-temperatures](https://github.com/Raunak827/LeetCodeDaily/tree/master/0739-daily-temperatures) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
 | [0898-transpose-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0898-transpose-matrix) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raunak827/LeetCodeDaily/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Raunak827/LeetCodeDaily/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
 | [1122-relative-sort-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1331-rank-transform-of-an-array) |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0349-intersection-of-two-arrays](https://github.com/Raunak827/LeetCodeDaily/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raunak827/LeetCodeDaily/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/Raunak827/LeetCodeDaily/tree/master/0455-assign-cookies) |
+| [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0977-squares-of-a-sorted-array) |
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
@@ -191,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/0287-find-the-duplicate-number) |
+| [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Raunak827/LeetCodeDaily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2478-longest-nice-subarray](https://github.com/Raunak827/LeetCodeDaily/tree/master/2478-longest-nice-subarray) |
