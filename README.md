@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Raunak827/LeetCodeDaily/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1677-matrix-diagonal-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1677-matrix-diagonal-sum) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1833-find-the-highest-altitude](https://github.com/Raunak827/LeetCodeDaily/tree/master/1833-find-the-highest-altitude) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1899-count-items-matching-a-rule](https://github.com/Raunak827/LeetCodeDaily/tree/master/1899-count-items-matching-a-rule) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1331-rank-transform-of-an-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/1331-rank-transform-of-an-array) |
 | [1482-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/1482-how-many-numbers-are-smaller-than-the-current-number) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Stack
 |  |
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1034-subarrays-with-k-different-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/1034-subarrays-with-k-different-integers) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Raunak827/LeetCodeDaily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Ordered Set
 |  |
@@ -200,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0645-set-mismatch](https://github.com/Raunak827/LeetCodeDaily/tree/master/0645-set-mismatch) |
 | [0861-flipping-an-image](https://github.com/Raunak827/LeetCodeDaily/tree/master/0861-flipping-an-image) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Raunak827/LeetCodeDaily/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2478-longest-nice-subarray](https://github.com/Raunak827/LeetCodeDaily/tree/master/2478-longest-nice-subarray) |
 ## Pigeonhole Principle
@@ -217,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0345-reverse-vowels-of-a-string](https://github.com/Raunak827/LeetCodeDaily/tree/master/0345-reverse-vowels-of-a-string) |
 | [1205-defanging-an-ip-address](https://github.com/Raunak827/LeetCodeDaily/tree/master/1205-defanging-an-ip-address) |
 | [1666-make-the-string-great](https://github.com/Raunak827/LeetCodeDaily/tree/master/1666-make-the-string-great) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1899-count-items-matching-a-rule](https://github.com/Raunak827/LeetCodeDaily/tree/master/1899-count-items-matching-a-rule) |
 ## Prefix Sum
 |  |
