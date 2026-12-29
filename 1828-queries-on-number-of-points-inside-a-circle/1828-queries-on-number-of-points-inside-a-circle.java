@@ -2,12 +2,14 @@ class Solution {
     public int[] countPoints(int[][] points, int[][] queries) {
         int[] res=new int[queries.length];
         for (int i=0;i<queries.length;i++){
-            int pts=0;
-            for (int j=0;j<points.length;j++){
-                int dist=((queries[i][0]-points[j][0])*(queries[i][0]-points[j][0]))+((queries[i][1]-points[j][1])*(queries[i][1]-points[j][1]));
-                if(dist<=queries[i][2]*queries[i][2]) pts++;
+            int x=queries[i][0];
+            int y=queries[i][1];
+            int r=queries[i][2];
+            for (int[] j:points){
+                int dx=j[0]-x;
+                int dy=j[1]-y;
+                if(dx*dx+dy*dy<=r*r) res[i]++;
             }
-            res[i]=pts;
         }
         return res;
     }
