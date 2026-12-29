@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1018-largest-perimeter-triangle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1018-largest-perimeter-triangle) |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
 | [1378-cells-with-odd-values-in-a-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/1378-cells-with-odd-values-in-a-matrix) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2383-add-two-integers](https://github.com/Raunak827/LeetCodeDaily/tree/master/2383-add-two-integers) |
 | [3908-valid-digit-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/3908-valid-digit-number) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1636-sort-array-by-increasing-frequency](https://github.com/Raunak827/LeetCodeDaily/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1677-matrix-diagonal-sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/1677-matrix-diagonal-sum) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Raunak827/LeetCodeDaily/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1833-find-the-highest-altitude](https://github.com/Raunak827/LeetCodeDaily/tree/master/1833-find-the-highest-altitude) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raunak827/LeetCodeDaily/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1899-count-items-matching-a-rule](https://github.com/Raunak827/LeetCodeDaily/tree/master/1899-count-items-matching-a-rule) |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1030-matrix-cells-in-distance-order](https://github.com/Raunak827/LeetCodeDaily/tree/master/1030-matrix-cells-in-distance-order) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Raunak827/LeetCodeDaily/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 ## Dynamic Programming
 |  |
 | ------- |
