@@ -10,16 +10,12 @@
  */
 class Solution {
     public ListNode mergeInBetween(ListNode list1, int a, int b, ListNode list2) {
-        ListNode head=list1, s=null;
-        for(int i=0;i<b;++i,head=head.next){
-            if(i==a-1){
-                s=head;
-            }
-        }
-        s.next=list2;
-        while(list2.next!=null) list2=list2.next;
-        list2.next=head.next;
-        head.next=null;
+        ListNode head=list1, s=list1;
+        for(int i=1;i<a;i++) head=head.next;
+        for(int i=0;i<b;i++) s=s.next;
+        head.next=list2;
+        while(head.next!=null) head=head.next;
+        head.next=s.next;
         return list1;
     }
 }
