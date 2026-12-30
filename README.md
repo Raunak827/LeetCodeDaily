@@ -300,5 +300,6 @@ A collection of LeetCode questions to ace the coding interview!
 ## Database
 |  |
 | ------- |
+| [1341-movie-rating](https://github.com/Raunak827/LeetCodeDaily/tree/master/1341-movie-rating) |
 | [1965-employees-with-missing-information](https://github.com/Raunak827/LeetCodeDaily/tree/master/1965-employees-with-missing-information) |
 <!---LeetCode Topics End-->
