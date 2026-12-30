@@ -297,4 +297,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Raunak827/LeetCodeDaily/tree/master/1021-remove-outermost-parentheses) |
+## Database
+|  |
+| ------- |
+| [1965-employees-with-missing-information](https://github.com/Raunak827/LeetCodeDaily/tree/master/1965-employees-with-missing-information) |
 <!---LeetCode Topics End-->
