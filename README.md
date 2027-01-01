@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Raunak827/LeetCodeDaily/tree/master/0004-median-of-two-sorted-arrays) |
 | [0016-3sum-closest](https://github.com/Raunak827/LeetCodeDaily/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/0018-4sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0051-n-queens](https://github.com/Raunak827/LeetCodeDaily/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Raunak827/LeetCodeDaily/tree/master/0054-spiral-matrix) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Raunak827/LeetCodeDaily/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/0018-4sum) |
 | [0142-linked-list-cycle-ii](https://github.com/Raunak827/LeetCodeDaily/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raunak827/LeetCodeDaily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/0287-find-the-duplicate-number) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Raunak827/LeetCodeDaily/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/Raunak827/LeetCodeDaily/tree/master/0018-4sum) |
 | [0349-intersection-of-two-arrays](https://github.com/Raunak827/LeetCodeDaily/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raunak827/LeetCodeDaily/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0455-assign-cookies](https://github.com/Raunak827/LeetCodeDaily/tree/master/0455-assign-cookies) |
