@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Raunak827/LeetCodeDaily/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0162-find-peak-element](https://github.com/Raunak827/LeetCodeDaily/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Raunak827/LeetCodeDaily/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Raunak827/LeetCodeDaily/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Raunak827/LeetCodeDaily/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Raunak827/LeetCodeDaily/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Raunak827/LeetCodeDaily/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -304,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1341-movie-rating](https://github.com/Raunak827/LeetCodeDaily/tree/master/1341-movie-rating) |
 | [1965-employees-with-missing-information](https://github.com/Raunak827/LeetCodeDaily/tree/master/1965-employees-with-missing-information) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Raunak827/LeetCodeDaily/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
